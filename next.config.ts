@@ -23,7 +23,6 @@ const nextConfig: NextConfig = {
     rules: {
       "*.{js,jsx,ts,tsx}": {
         loaders: [loaderPath],
-        as: "*.js", // Important: tell turbopack output is JS
       },
     },
   },
